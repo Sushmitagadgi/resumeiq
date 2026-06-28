@@ -1,10 +1,11 @@
+# local runner configuration
 stages:
   - audit
 
 phase3_repo_audit:
   stage: audit
   tags:
-    - local
+    - resumeiq
   script:
     - python scripts/repo_audit.py --all
   rules:

@@ -1,6 +1,7 @@
 import requests
 import json
 import logging
+import re
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
 DEFAULT_MODEL = "llama3:latest"

@@ -1,6 +1,8 @@
 # local runner configuration
 stages:
   - audit
+  - lint
+  - test
 
 phase3_repo_audit:
   stage: audit
@@ -8,5 +10,23 @@ phase3_repo_audit:
     - resumeiq
   script:
     - python scripts/repo_audit.py --all
+  rules:
+    - when: always
+
+lint_check:
+  stage: lint
+  tags:
+    - resumeiq
+  script:
+    - ruff check .
+  rules:
+    - when: always
+
+unit_test:
+  stage: test
+  tags:
+    - resumeiq
+  script:
+    - python -m unittest test_db.py
   rules:
     - when: always

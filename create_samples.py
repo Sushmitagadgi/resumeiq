@@ -1,7 +1,5 @@
 import os
 import fitz  # PyMuPDF
-from PIL import Image
-import io
 
 def generate_samples():
     output_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sample_resumes")

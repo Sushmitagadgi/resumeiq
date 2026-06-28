@@ -2,7 +2,7 @@ import os
 import json
 from parser import extract_text_from_pdf_path
 from llm import parse_resume_with_llm
-from database import init_db, save_candidate, list_candidates, get_candidate
+from database import init_db, save_candidate, get_candidate
 
 def test_pipeline():
     print("Initializing SQLite Database...")

@@ -1,7 +1,6 @@
 import sqlite3
 import json
 import os
-from datetime import datetime
 
 DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "resumes.db")
 

@@ -447,3 +447,38 @@ Dashboard
 - Testing
 - Offline Validation
 - Final Demo
+
+---
+
+# Phase 3 Repo Audit
+
+Phase 3 submission target: all repository metadata and audit checks must pass before 3 PM.
+
+Local audit command:
+
+```bash
+python scripts/repo_audit.py --all
+```
+
+Current audit scope:
+
+- README metadata
+- SPEC coverage
+- CONTRIBUTING guide
+- CHANGELOG
+- LICENSE
+- .gitignore
+- pre-commit configuration
+- GitLab CI local runner configuration
+- issue ownership, estimates, and due dates
+- work-division plan
+- demo submission plan
+- semantic commit rules
+- markdown formatting
+- security and no-secret checks
+
+Expected result:
+
+```text
+15/15 checks passed
+```

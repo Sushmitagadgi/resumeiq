@@ -1,0 +1,11 @@
+stages:
+  - audit
+
+phase3_repo_audit:
+  stage: audit
+  tags:
+    - local
+  script:
+    - python scripts/repo_audit.py --all
+  rules:
+    - when: always

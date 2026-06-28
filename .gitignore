@@ -1,0 +1,44 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node/frontend
+node_modules/
+dist/
+build/
+coverage/
+
+# Local data
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+exports/
+sample_resumes/private/
+
+# Models
+models/*.gguf
+models/*.bin
+models/*.safetensors
+
+# Secrets/logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Mobile/build artifacts
+*.apk
+*.aab
+artifacts/

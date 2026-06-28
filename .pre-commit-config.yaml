@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: resumeiq-phase3-audit
+        name: ResumeIQ Phase 3 audit
+        entry: python scripts/repo_audit.py --all
+        language: system
+        pass_filenames: false

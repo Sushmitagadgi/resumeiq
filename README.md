@@ -462,23 +462,19 @@ python scripts/repo_audit.py --all
 
 Current audit scope:
 
-- README metadata
-- SPEC coverage
-- CONTRIBUTING guide
-- CHANGELOG
-- LICENSE
-- .gitignore
-- pre-commit configuration
-- GitLab CI local runner configuration
-- issue ownership, estimates, and due dates
-- work-division plan
-- demo submission plan
-- semantic commit rules
-- markdown formatting
-- security and no-secret checks
+1. Required files presence
+2. README metadata and security posture
+3. Contributing workflow and semantic commit types
+4. Version sections in CHANGELOG
+5. GPL-3.0 declaration in LICENSE
+6. Artifact ignore rules in .gitignore
+7. Pre-commit hooks and GitLab CI local runner setup
+8. Issue tracking and work-division plans
+9. Demo submission target formats
+10. Markdown formatting and secrets inspection
 
 Expected result:
 
 ```text
-15/15 checks passed
+10/10 checks passed
 ```

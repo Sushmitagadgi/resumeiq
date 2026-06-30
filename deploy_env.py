@@ -51,7 +51,7 @@ def main():
     # 3. Check if localtunnel is already running by checking processes
     # We can check if a process with 'npx localtunnel' or 'localtunnel' is active
     try:
-        proc_check = subprocess.check_output(["pgrep", "-f", "localtunnel"])
+        subprocess.check_output(["pgrep", "-f", "localtunnel"])
         lt_running = True
     except (subprocess.CalledProcessError, FileNotFoundError):
         lt_running = False

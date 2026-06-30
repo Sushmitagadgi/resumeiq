@@ -5,6 +5,9 @@ stages:
   - test
   - deploy
 
+before_script:
+  - export PATH="/opt/anaconda3/bin:$PATH"
+
 phase3_repo_audit:
   stage: audit
   tags:

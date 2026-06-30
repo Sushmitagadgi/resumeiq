@@ -69,8 +69,18 @@ Before submission, verify:
 
 ## Fallback Order
 
-| Priority | Submission Type | Reason |
-| -------- | --------------- | ------ |
 | 1 | Web/PWA | Best match for current ResumeIQ architecture |
 | 2 | CLI build | Fastest fallback if frontend deployment is blocked |
 | 3 | Mobile APK | Requires extra packaging work |
+
+---
+
+## 🌐 Active Live Deployment Info (Web Track)
+
+The application has been deployed locally and exposed using a secure tunnel. The live environment is registered in GitLab under **Operate > Environments**.
+
+- **Live Application URL**: [https://bitter-ghosts-do.loca.lt](https://bitter-ghosts-do.loca.lt)
+- **Bypass Password (Public IP)**: `122.175.62.172`
+  *(Note: When loading the URL, localtunnel might present a landing page asking for the host's public IP address to prevent phishing. Enter the bypass password above to access the Streamlit UI).*
+- **Deployment Type**: Streamlit Web UI running completely offline on CPU local resources.
+

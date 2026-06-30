@@ -42,3 +42,8 @@ models/*.safetensors
 *.apk
 *.aab
 artifacts/
+
+# Deployment outputs
+DEPLOYMENT_INFO.txt
+deploy.env
+

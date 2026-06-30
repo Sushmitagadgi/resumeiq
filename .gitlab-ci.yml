@@ -3,6 +3,7 @@ stages:
   - audit
   - lint
   - test
+  - deploy
 
 phase3_repo_audit:
   stage: audit
@@ -28,5 +29,20 @@ unit_test:
     - resumeiq
   script:
     - python -m unittest test_db.py
+  rules:
+    - when: always
+
+deploy_production:
+  stage: deploy
+  tags:
+    - resumeiq
+  script:
+    - cp /Users/sai/resumeiq_deploy.env deploy.env
+  artifacts:
+    reports:
+      dotenv: deploy.env
+  environment:
+    name: production
+    url: $DYNAMIC_ENVIRONMENT_URL
   rules:
     - when: always

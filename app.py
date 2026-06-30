@@ -253,8 +253,31 @@ with st.sidebar:
     
     st.markdown("### ⚙️ System Status")
     st.success("🔌 Database: Connected (resumes.db)")
-    st.success("🧠 LLM: Ollama (llama3:latest)")
-    st.success("🖼️ OCR: Tesseract (Active)")
+    
+    # Check LLM connection status dynamically
+    import requests
+    ollama_active = False
+    try:
+        r = requests.get("http://localhost:11434/", timeout=1)
+        if r.status_code == 200:
+            ollama_active = True
+    except Exception:
+        pass
+
+    # Check Tesseract status dynamically
+    import shutil
+    tesseract_active = shutil.which("tesseract") is not None
+    
+    if ollama_active:
+        st.success("🧠 LLM: Ollama (llama3:latest)")
+    else:
+        st.warning("🧠 LLM: Emulation (Ollama Offline)")
+        
+    if tesseract_active:
+        st.success("🖼️ OCR: Tesseract (Active)")
+    else:
+        st.warning("🖼️ OCR: Fallback (Tesseract Offline)")
+        
     st.info("🌐 Environment: 100% Offline (Local)")
     
     st.divider()
@@ -649,6 +672,9 @@ elif menu_selection == "📤 Upload & Parse Resumes":
                     with log_placeholder:
                         st.write(f"❌ Error during AI query: {err}")
                     continue
+                
+                if raw_llm_resp and "Emulation" in raw_llm_resp:
+                    st.warning("⚠️ Running in Emulation Mode: local Ollama not detected. Parsing emulated offline via local regex heuristics.")
                 
                 with log_placeholder:
                     st.success("✅ Information extraction complete.")

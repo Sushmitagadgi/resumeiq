@@ -53,7 +53,7 @@ def main():
     try:
         proc_check = subprocess.check_output(["pgrep", "-f", "localtunnel"])
         lt_running = True
-    except subprocess.CalledProcessError:
+    except (subprocess.CalledProcessError, FileNotFoundError):
         lt_running = False
         
     if lt_running:

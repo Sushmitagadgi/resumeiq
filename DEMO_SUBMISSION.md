@@ -79,8 +79,8 @@ Before submission, verify:
 
 The application has been deployed locally and exposed using a secure tunnel. The live environment is registered in GitLab under **Operate > Environments**.
 
-- **Live Application URL**: [https://bitter-ghosts-do.loca.lt](https://bitter-ghosts-do.loca.lt)
-- **Bypass Password (Public IP)**: `122.175.62.172`
+- **Live Application URL**: [https://orange-impalas-accept.loca.lt](https://orange-impalas-accept.loca.lt)
+- **Bypass Password (Public IP)**: `152.59.203.213`
   *(Note: When loading the URL, localtunnel might present a landing page asking for the host's public IP address to prevent phishing. Enter the bypass password above to access the Streamlit UI).*
 - **Deployment Type**: Streamlit Web UI running completely offline on CPU local resources.
 
